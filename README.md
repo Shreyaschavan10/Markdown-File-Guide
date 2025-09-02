@@ -16,6 +16,8 @@ Use `#` symbols for headings. More `#` = smaller heading.
 ## Heading 2
 ### Heading 3
 #### Heading 4
+##### Heading 5
+###### Heading 6
 ```
 
 👉 Output:
@@ -23,12 +25,15 @@ Use `#` symbols for headings. More `#` = smaller heading.
 # Heading 1  
 ## Heading 2  
 ### Heading 3  
-#### Heading 4  
+#### Heading 4
+##### Heading 5
+###### Heading 6
+
 
 ---
 
 ## 2. Text Formatting
-
+use below symbols within the text for text formatting
 ```markdown
 **Bold Text**  
 *Italic Text*  
@@ -45,7 +50,7 @@ Use `#` symbols for headings. More `#` = smaller heading.
 ---
 
 ## 3. Lists
-
+Use Hyphen(-) to create a list.
 ### Unordered List
 ```markdown
 - Item 1
@@ -61,6 +66,7 @@ Use `#` symbols for headings. More `#` = smaller heading.
   - Sub Item 2  
 
 ### Ordered List
+Directly use numbers to create ordered list.
 ```markdown
 1. First
 2. Second
@@ -75,7 +81,7 @@ Use `#` symbols for headings. More `#` = smaller heading.
 ---
 
 ## 4. Links
-
+To display link, describe link text whatever you want to display as link in square brackets[]. followed by actual link in brackets().
 ```markdown
 [Visit GitHub](https://github.com)
 ```
@@ -85,6 +91,7 @@ Use `#` symbols for headings. More `#` = smaller heading.
 ---
 
 ## 5. Images
+To create Image link, start with '!' then describe image name whatever you want to display as link in square brackets []. Followed by actual link of image in brackets().
 
 ```markdown
 ![Alt Text](https://via.placeholder.com/150)
@@ -133,7 +140,7 @@ def hello():
 ---
 
 ## 8. Tables
-
+To create table for e.g showing query results in table use '|'.  
 ```markdown
 | Name   | Age | Role     |
 |--------|-----|----------|
@@ -175,20 +182,7 @@ def hello():
 
 ---
 
-## 11. Badges (Optional, from Shields.io)
-
-```markdown
-![License](https://img.shields.io/badge/license-MIT-green)
-![Build](https://img.shields.io/badge/build-passing-brightgreen)
-```
-
-👉 Output:  
-![License](https://img.shields.io/badge/license-MIT-green)  
-![Build](https://img.shields.io/badge/build-passing-brightgreen)  
-
----
-
-## 12. Emojis
+## 11. Emojis
 
 GitHub supports emojis 🎉.  
 Use `:smile:` → 😄  
@@ -196,7 +190,7 @@ Full list: [Emoji Cheat Sheet](https://github.com/ikatyang/emoji-cheat-sheet)
 
 ---
 
-## 13. Collapsible Sections
+## 12. Collapsible Sections
 
 ```markdown
 <details>
@@ -218,7 +212,7 @@ Full list: [Emoji Cheat Sheet](https://github.com/ikatyang/emoji-cheat-sheet)
 
 ---
 
-## 14. Adding a Table of Contents
+## 13. Adding a Table of Contents
 
 ```markdown
 - [Headings](#1-headings)
